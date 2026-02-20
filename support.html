@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cashwise — Support</title>
+    <style>
+        :root {
+            --text: #1a1a2e;
+            --muted: #555;
+            --bg: #fafafa;
+            --accent: #2563eb;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.7;
+            padding: 2rem 1.5rem;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+        h2 { font-size: 1.2rem; margin-top: 2rem; margin-bottom: 0.5rem; }
+        h3 { font-size: 1.05rem; margin-top: 1.25rem; margin-bottom: 0.4rem; }
+        p, li { margin-bottom: 0.75rem; }
+        ul, ol { padding-left: 1.25rem; }
+        .tagline { color: var(--muted); font-size: 1rem; margin-bottom: 2rem; }
+        a { color: var(--accent); }
+        .contact-box {
+            background: #eef2ff;
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            border-radius: 6px;
+            margin-bottom: 2rem;
+        }
+        .contact-box a { font-weight: 600; }
+        .faq-item { margin-bottom: 1.5rem; }
+        .faq-item h3 { color: var(--text); }
+        footer { margin-top: 3rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid #ddd; padding-top: 1rem; }
+    </style>
+</head>
+<body>
+    <h1>Support</h1>
+    <p class="tagline">We're here to help you get the most out of Cashwise.</p>
+
+    <div class="contact-box">
+        <p><strong>Email us:</strong> <a href="mailto:support@cashwise.app">support@cashwise.app</a></p>
+        <p>We aim to respond within 24 hours on weekdays.</p>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <h3>How do I import my bank statement?</h3>
+        <p>Export a CSV file from your bank's website or app, then open Cashwise and go to <strong>Profile → Import CSV</strong>. Select your file and Cashwise will automatically detect the format. We support Yonder, Barclays, Amex, Monzo, Revolut, and most other UK bank CSV formats.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Where is my data stored?</h3>
+        <p>All your financial data is stored <strong>locally on your device only</strong>. We do not have servers and we cannot see your transactions. Your data is protected by your device's built-in encryption.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>What happens if I delete the app?</h3>
+        <p>All locally stored data will be permanently deleted. We recommend keeping your original CSV files as backups. A cloud backup feature is planned for a future update.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>How does the free trial work?</h3>
+        <p>New users get a <strong>3-day free trial</strong> with full access to all features. If you don't cancel before the trial ends, your subscription will automatically start at the plan you selected (Monthly: £1.99/mo or Annual: £16.00/yr).</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>How do I cancel my subscription?</h3>
+        <p>You can cancel at any time through Apple:</p>
+        <ol>
+            <li>Open <strong>Settings</strong> on your iPhone</li>
+            <li>Tap your name at the top → <strong>Subscriptions</strong></li>
+            <li>Tap <strong>Cashwise</strong> → <strong>Cancel Subscription</strong></li>
+        </ol>
+        <p>You'll keep access until the end of your current billing period.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>My CSV didn't import correctly</h3>
+        <p>If auto-detection didn't pick the right format, try selecting your bank manually from the format picker during import. If your bank isn't listed, try "Generic CSV" — it works with most standard formats.</p>
+        <p>If you're still having trouble, email us at <a href="mailto:support@cashwise.app">support@cashwise.app</a> with the name of your bank and we'll look into adding support for it.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>How do I request a refund?</h3>
+        <p>Refunds are handled by Apple. Visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>, sign in with your Apple ID, find the Cashwise purchase, and request a refund.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Can I use Cashwise on multiple devices?</h3>
+        <p>Your subscription works on any device signed into the same Apple ID. However, since data is currently stored locally, your transactions won't sync between devices. Multi-device sync is planned for a future update.</p>
+    </div>
+
+    <h2>Legal</h2>
+    <ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-of-service.html">Terms of Service</a></li>
+    </ul>
+
+    <footer>
+        <p>&copy; 2026 Tom Cameron. Cashwise.</p>
+    </footer>
+</body>
+</html>
